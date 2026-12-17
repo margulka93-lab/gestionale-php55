@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fatture - Gestionale ordini</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&amp;family=Barlow+Condensed:wght@700&amp;family=JetBrains+Mono&amp;display=swap">
+<link rel="stylesheet" href="stile.css">
+</head>
+<body>
+<header><div class="contenitore">
+<p class="marchio">Gestionale ordini</p>
+<nav aria-label="Sezioni">
+<a href="?pagina=catalogo">Catalogo</a>
+<a href="?pagina=preventivo">Preventivo</a>
+<a href="?pagina=ordini">Ordini</a>
+<a href="?pagina=fatture" aria-current="page">Fatture</a>
+<a href="?pagina=report">Report</a>
+</nav>
+</div></header>
+<main class="contenitore">
+<h1>Fatture</h1>
+<div class="scheda"><pre>== FATTURE ==
+Fattura 1/2026 - comune di esempio
+  Scadenza:    14 February 2026
+  Condizioni:  riservato 10%
+  Imponibile:  EUR 377.80
+  Scontato:    EUR 340.02
+  Spedizione:  EUR 12.50 (standard)
+  IVA 22%:     EUR 77.55
+  TOTALE:      EUR 430.07
+Fattura 2/2026 - laura d'esempio
+  Scadenza:    05 March 2026
+  Condizioni:  listino
+  Imponibile:  EUR 239.79
+  Scontato:    EUR 239.79
+  Spedizione:  EUR 25.00 (urgente)
+  IVA 22%:     EUR 58.25
+  TOTALE:      EUR 323.04
+Fattura 3/2026 - società dimostrativa srl
+  Scadenza:    30 March 2026
+  Condizioni:  riservato 5%
+  Imponibile:  EUR 899.20
+  Scontato:    EUR 854.24
+  Spedizione:  EUR 15.00 (urgente)
+  IVA 22%:     EUR 191.23
+  TOTALE:      EUR 1060.47
+Fattura 4/2026 - paolo prova
+  Scadenza:    09 April 2026
+  Condizioni:  listino
+  Imponibile:  EUR 281.25
+  Scontato:    EUR 281.25
+  Spedizione:  EUR 0.00 (ritiro)
+  IVA 22%:     EUR 61.88
+  TOTALE:      EUR 343.13
+Fattura 5/2026 - comune di esempio
+  Scadenza:    30 May 2026
+  Condizioni:  riservato 10%
+  Imponibile:  EUR 1478.55
+  Scontato:    EUR 1330.70
+  Spedizione:  EUR 0.00 (standard)
+  IVA 22%:     EUR 292.75
+  TOTALE:      EUR 1623.45
+</pre></div>
+<pre class="anomalie">Anomalie registrate: 0
+</pre>
+</main>
+</body>
+</html>

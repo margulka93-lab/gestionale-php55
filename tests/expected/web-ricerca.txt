@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Catalogo - Gestionale ordini</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&amp;family=Barlow+Condensed:wght@700&amp;family=JetBrains+Mono&amp;display=swap">
+<link rel="stylesheet" href="stile.css">
+</head>
+<body>
+<header><div class="contenitore">
+<p class="marchio">Gestionale ordini</p>
+<nav aria-label="Sezioni">
+<a href="?pagina=catalogo" aria-current="page">Catalogo</a>
+<a href="?pagina=preventivo">Preventivo</a>
+<a href="?pagina=ordini">Ordini</a>
+<a href="?pagina=fatture">Fatture</a>
+<a href="?pagina=report">Report</a>
+</nav>
+</div></header>
+<main class="contenitore">
+<h1>Catalogo</h1>
+<form class="scheda" method="get">
+  <input type="hidden" name="pagina" value="catalogo">
+  <input type="hidden" name="ordina" value="prezzo">
+  <label for="q">Cerca nella descrizione</label>
+  <input id="q" name="q" value="cavo">
+  <button>Cerca</button>
+</form>
+<div class="scheda">
+<p>Articoli trovati: 2</p>
+<table>
+<tr>
+<th scope="col"><a href="?pagina=catalogo&amp;ordina=codice&amp;q=cavo">Codice</a></th>
+<th scope="col"><a href="?pagina=catalogo&amp;ordina=descrizione&amp;q=cavo">Descrizione</a></th>
+<th scope="col"><a href="?pagina=catalogo&amp;ordina=prezzo&amp;q=cavo">Prezzo</a></th>
+<th scope="col"><a href="?pagina=catalogo&amp;ordina=giacenza&amp;q=cavo">Giacenza</a></th>
+<th scope="col">Stato</th>
+</tr>
+<tr>
+<td>CAV-001</td>
+<td>Cavo di rete Cat6 5m</td>
+<td class="num">EUR 6.10</td>
+<td class="num">120</td>
+<td>Disponibile</td>
+</tr>
+<tr>
+<td>CAV-002</td>
+<td>Cavo HDMI 2m</td>
+<td class="num">EUR 9.90</td>
+<td class="num">15</td>
+<td>Da riordinare</td>
+</tr>
+</table>
+</div>
+<pre class="anomalie">Anomalie registrate: 0
+</pre>
+</main>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Preventivo - Gestionale ordini</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;700&amp;family=Barlow+Condensed:wght@700&amp;family=JetBrains+Mono&amp;display=swap">
+<link rel="stylesheet" href="stile.css">
+</head>
+<body>
+<header><div class="contenitore">
+<p class="marchio">Gestionale ordini</p>
+<nav aria-label="Sezioni">
+<a href="?pagina=catalogo">Catalogo</a>
+<a href="?pagina=preventivo" aria-current="page">Preventivo</a>
+<a href="?pagina=ordini">Ordini</a>
+<a href="?pagina=fatture">Fatture</a>
+<a href="?pagina=report">Report</a>
+</nav>
+</div></header>
+<main class="contenitore">
+<h1>Preventivo</h1>
+<form class="scheda" method="post" action="?pagina=preventivo">
+  <label for="cliente">Cliente</label>
+  <select id="cliente" name="cliente">
+    <option value="C1" selected>Comune Di Esempio</option>
+    <option value="C2">Laura D'Esempio</option>
+    <option value="C3">Società Dimostrativa Srl</option>
+    <option value="C4">Paolo Prova</option>
+  </select>
+  <label for="codice">Articolo</label>
+  <select id="codice" name="codice">
+    <option value="CAV-001">Cavo di rete Cat6 5m</option>
+    <option value="CAV-002">Cavo HDMI 2m</option>
+    <option value="SWI-010">Switch 8 porte</option>
+    <option value="ROU-020" selected>Router aziendale</option>
+    <option value="MON-100">Monitor 27 pollici</option>
+    <option value="TAS-005">Tastiera USB</option>
+    <option value="KIT7">Kit fascette assortite</option>
+  </select>
+  <label for="quantita">Quantità</label>
+  <input id="quantita" name="quantita" inputmode="numeric" value="3">
+  <button>Calcola</button>
+</form>
+<div class="scheda"><table>
+<tr><th scope="row">Imponibile</th><td class="num">EUR 659.97</td></tr>
+<tr><th scope="row">Condizioni</th><td class="num">riservato 10%</td></tr>
+<tr><th scope="row">Scontato</th><td class="num">EUR 593.97</td></tr>
+<tr><th scope="row">Spedizione</th><td class="num">EUR 0.00</td></tr>
+<tr><th scope="row">IVA 22%</th><td class="num">EUR 130.67</td></tr>
+<tr><th scope="row">Totale</th><td class="num">EUR 724.64</td></tr>
+</table></div>
+<pre class="anomalie">Anomalie registrate: 0
+</pre>
+</main>
+</body>
+</html>

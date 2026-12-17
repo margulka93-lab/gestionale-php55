@@ -1,0 +1,42 @@
+== FATTURE ==
+Fattura 1/2026 - comune di esempio
+  Scadenza:    14 February 2026
+  Condizioni:  riservato 10%
+  Imponibile:  EUR 377.80
+  Scontato:    EUR 340.02
+  Spedizione:  EUR 12.50 (standard)
+  IVA 22%:     EUR 77.55
+  TOTALE:      EUR 430.07
+Fattura 2/2026 - laura d'esempio
+  Scadenza:    05 March 2026
+  Condizioni:  listino
+  Imponibile:  EUR 239.79
+  Scontato:    EUR 239.79
+  Spedizione:  EUR 25.00 (urgente)
+  IVA 22%:     EUR 58.25
+  TOTALE:      EUR 323.04
+Fattura 3/2026 - società dimostrativa srl
+  Scadenza:    30 March 2026
+  Condizioni:  riservato 5%
+  Imponibile:  EUR 899.20
+  Scontato:    EUR 854.24
+  Spedizione:  EUR 15.00 (urgente)
+  IVA 22%:     EUR 191.23
+  TOTALE:      EUR 1060.47
+Fattura 4/2026 - paolo prova
+  Scadenza:    09 April 2026
+  Condizioni:  listino
+  Imponibile:  EUR 281.25
+  Scontato:    EUR 281.25
+  Spedizione:  EUR 0.00 (ritiro)
+  IVA 22%:     EUR 61.88
+  TOTALE:      EUR 343.13
+Fattura 5/2026 - comune di esempio
+  Scadenza:    30 May 2026
+  Condizioni:  riservato 10%
+  Imponibile:  EUR 1478.55
+  Scontato:    EUR 1330.70
+  Spedizione:  EUR 0.00 (standard)
+  IVA 22%:     EUR 292.75
+  TOTALE:      EUR 1623.45
+Anomalie registrate: 0

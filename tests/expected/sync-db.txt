@@ -1,0 +1,4 @@
+== SINCRONIZZAZIONE DB ==
+CAV-001 | Cavo di rete Cat6 5m | 6.10 | 120
+CAV-002 | Cavo HDMI 2m | 9.90 | 15
+Anomalie registrate: 0

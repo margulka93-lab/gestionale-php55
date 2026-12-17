@@ -1,0 +1,20 @@
+== EVASIONE ORDINI ==
+Ordine 1001 del 15/01/2026 - Comune Di Esempio (note: 2)
+  CAV-001 x 30: evaso
+  SWI-010 x 4: evaso
+Ordine 1002 del 03/02/2026 - Laura D'Esempio (note: 0)
+  ROU-020 x 1: evaso
+  CAV-002 x 2: evaso
+Ordine 1003 del 28/02/2026 - Società Dimostrativa Srl (note: 1)
+  MON-100 x 4: evaso
+  TAS-005 x 10: evaso
+Ordine 1004 del 10/03/2026 - Paolo Prova (note: 0)
+  KIT7 x 25: evaso
+  CAV-002 x 20: NON DISPONIBILE
+Ordine 1005 del 30/04/2026 - Comune Di Esempio (note: 0)
+  ROU-020 x 5: NON DISPONIBILE
+  MON-100 x 2: evaso
+Disponibilita' prevista CAV-001: 140
+Da riordinare: CAV-002, MON-100
+Priorita' di consegna: clienti privati > clienti PA
+Anomalie registrate: 0

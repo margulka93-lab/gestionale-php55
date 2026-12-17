@@ -1,0 +1,10 @@
+{"ritiro":{"ordini":1,"valore":281.25,"quota_media":281.25},"standard":{"ordini":2,"valore":1856.35,"quota_media":928.175},"urgente":{"ordini":2,"valore":1138.99,"quota_media":569.495}}
+<table>
+<tr><td>1001</td><td>Comune Di Esempio</td></tr>
+<tr><td>1002</td><td>Laura D'Esempio</td></tr>
+<tr><td>1003</td><td>Società Dimostrativa Srl</td></tr>
+<tr><td>1004</td><td>Paolo Prova</td></tr>
+<tr><td>1005</td><td>Comune Di Esempio</td></tr>
+</table>
+<!-- articoli serializzati e riletti: 7 -->
+Anomalie registrate: 0

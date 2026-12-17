@@ -1,0 +1,25 @@
+*{box-sizing:border-box}
+body{margin:0;background:#F3F4F6;color:#1A1A1A;font:16px/1.7 Barlow,Arial,sans-serif}
+.contenitore{max-width:1200px;margin:0 auto;padding:0 24px}
+header{background:#034563;color:#FFFFFF;padding:12px 0}
+header .contenitore{display:flex;flex-wrap:wrap;gap:16px 32px;align-items:center}
+.marchio{margin:0;font:700 24px/1.2 'Barlow Condensed',Arial,sans-serif}
+nav{display:flex;flex-wrap:wrap;gap:8px}
+nav a{color:#FFFFFF;text-decoration:none;text-transform:uppercase;letter-spacing:.08em;font-size:14px;padding:8px 12px;border-bottom:3px solid transparent}
+nav a[aria-current=page]{border-bottom-color:#ED6B3B}
+h1{font:700 36px/1.2 'Barlow Condensed',Arial,sans-serif;color:#034563;margin:32px 0 16px}
+.scheda{background:#FFFFFF;border-radius:6px;box-shadow:0 2px 12px rgba(3,69,99,.10);padding:24px;margin-bottom:24px;overflow-x:auto}
+form.scheda{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+label{font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:#374151}
+input,select{font:inherit;padding:8px 12px;border:1px solid #6B7280;border-radius:4px}
+button{font:700 19px/1.2 Barlow,Arial,sans-serif;background:#ED6B3B;color:#FFFFFF;border:0;border-radius:4px;padding:12px 24px;text-transform:uppercase;letter-spacing:.08em;cursor:pointer}
+button:hover{background:#C04D1C}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #0A6A9A;outline-offset:2px}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:8px 12px;border-bottom:1px solid #F3F4F6}
+th{font-size:14px;text-transform:uppercase;letter-spacing:.08em;color:#374151}
+th a{color:#034563}
+.num{text-align:right;white-space:nowrap}
+pre{font:14px/1.7 'JetBrains Mono',Consolas,monospace;margin:0;overflow-x:auto}
+.errore{color:#DC2626;font-weight:700}
+.anomalie{color:#374151;padding:16px 0 32px}

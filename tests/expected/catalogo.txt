@@ -1,0 +1,11 @@
+== CATALOGO ==
+CAV-001  C Cavo di rete Cat6 5m             EUR 6.10 giac. 120  fam. CAV   OK
+CAV-002  C Cavo HDMI 2m                     EUR 9.90 giac.  15  fam. CAV   OK
+SWI-010  S Switch 8 porte                  EUR 48.70 giac.  12  fam. SWI   OK
+ROU-020  R Router aziendale               EUR 219.99 giac.   4  fam. ROU   OK
+MON-100  M Monitor 27 pollici             EUR 189.30 giac.   9  fam. MON   OK
+TAS-005  T Tastiera USB                    EUR 14.20 giac.  60  fam. TAS   OK
+KIT7     K Kit fascette assortite           EUR 3.33 giac. 200  fam. VARIE CODICE NON STANDARD
+Codici: CAV-001, CAV-002, SWI-010, ROU-020, MON-100, TAS-005, KIT7
+Ricerca 'cavo': CAV-001, CAV-002
+Anomalie registrate: 0

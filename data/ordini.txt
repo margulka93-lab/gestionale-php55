@@ -1,0 +1,5 @@
+1001|C1|2026-01-15|standard|CAV-001:30,SWI-010:4|consegna al piano/ riferimento ufficio acquisti
+1002|C2|2026-02-03|urgente|ROU-020:1,CAV-002:2
+1003|C3|2026-02-28|urgente|MON-100:4,TAS-005:10|fragile
+1004|C4|2026-03-10|ritiro|KIT7:25,CAV-002:20
+1005|C1|2026-04-30|standard|ROU-020:5,MON-100:2

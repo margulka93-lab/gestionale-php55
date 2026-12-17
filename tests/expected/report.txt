@@ -1,0 +1,11 @@
+== REPORT ==
+ritiro     ordini: 1  valore: EUR 281.25
+standard   ordini: 2  valore: EUR 1856.35
+urgente    ordini: 2  valore: EUR 1138.99
+Ordini analizzati: 1001, 1002, 1003, 1004, 1005
+Ultimo letto dal puntatore: false
+Media annullati: n.d.
+Listino speciale: assente
+Lunghezza titolo: 0
+Il primo ordine ha il campo note: si
+Anomalie registrate: 0
